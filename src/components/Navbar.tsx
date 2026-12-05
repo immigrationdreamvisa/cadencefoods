@@ -32,6 +32,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
     { id: 'purpose', label: 'Purpose' },
     { id: 'capabilities', label: 'Capabilities' },
     { id: 'why-cadence', label: 'Why Cadence' },
+    { id: 'careers', label: 'Careers' },
     { id: 'contact', label: 'Contact' },
   ];
 

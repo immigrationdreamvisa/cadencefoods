@@ -10,6 +10,7 @@ import { HomePage } from './pages/HomePage';
 import { PurposePage } from './pages/PurposePage';
 import { CapabilitiesPage } from './pages/CapabilitiesPage';
 import { WhyCadencePage } from './pages/WhyCadencePage';
+import { CareersPage } from './pages/CareersPage';
 import { ContactPage } from './pages/ContactPage';
 import { PageId } from './types';
 
@@ -22,7 +23,7 @@ export default function App() {
   useEffect(() => {
     const handleHashChange = () => {
       const hash = window.location.hash.replace('#', '').toLowerCase();
-      if (['home', 'purpose', 'capabilities', 'why-cadence', 'contact'].includes(hash)) {
+      if (['home', 'purpose', 'capabilities', 'why-cadence', 'careers', 'contact'].includes(hash)) {
         setCurrentPage(hash as PageId);
       }
     };
@@ -68,6 +69,10 @@ export default function App() {
 
         {currentPage === 'why-cadence' && (
           <WhyCadencePage onNavigate={navigateTo} />
+        )}
+
+        {currentPage === 'careers' && (
+          <CareersPage onNavigate={navigateTo} />
         )}
 
         {currentPage === 'contact' && (

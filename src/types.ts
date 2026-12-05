@@ -1,4 +1,4 @@
-export type PageId = 'home' | 'purpose' | 'capabilities' | 'why-cadence' | 'contact';
+export type PageId = 'home' | 'purpose' | 'capabilities' | 'why-cadence' | 'careers' | 'contact';
 
 export interface RouteState {
   page: PageId;

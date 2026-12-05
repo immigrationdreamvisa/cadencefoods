@@ -90,6 +90,14 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               </li>
               <li>
                 <button
+                  onClick={() => handleNav('careers')}
+                  className="hover:text-white transition-colors cursor-pointer"
+                >
+                  Careers
+                </button>
+              </li>
+              <li>
+                <button
                   onClick={() => handleNav('contact')}
                   className="hover:text-white transition-colors cursor-pointer"
                 >
